@@ -94,9 +94,6 @@ body {
   font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
   color: rgb(var(--fg));
   background-color: rgb(var(--ink-950));
-  background-image:
-    radial-gradient(1100px 520px at 78% -8%, var(--glow-a), transparent 65%),
-    radial-gradient(900px 480px at 8% 108%, var(--glow-b), transparent 70%);
   background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -135,10 +132,6 @@ html[data-theme='light'] .theme-icon-sun {
   /* Page title block; the accent dot comes from CSS so every page agrees. */
   .page-heading h1 {
     @apply mt-7 mb-4 text-3xl font-semibold leading-tight tracking-tight text-fg-strong sm:text-5xl;
-  }
-  .page-heading h1::after {
-    content: '.';
-    color: rgb(var(--accent));
   }
   .page-heading p {
     @apply max-w-2xl text-sm leading-relaxed text-fg-muted sm:text-base;
