@@ -7,16 +7,16 @@
   </defs>
   <rect width="1200" height="630" fill="#05070c" />
   <rect width="1200" height="630" fill="url(#glow)" />
-  <text x="96" y="300" font-family="Inter, system-ui, sans-serif" font-size="28" letter-spacing="6" fill="#5c6470">
+  <text x="96" y="300" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="28" letter-spacing="6" fill="#5c6470">
     COURSES AND LESSON NOTES
   </text>
-  <text x="96" y="392" font-family="Inter, system-ui, sans-serif" font-size="76" font-weight="700" fill="#f2f5f3">
+  <text x="96" y="392" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="76" font-weight="700" fill="#f2f5f3">
     Patrick Goodwin
   </text>
-  <text x="96" y="478" font-family="Inter, system-ui, sans-serif" font-size="76" font-weight="700" fill="#8debc4">
+  <text x="96" y="478" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="76" font-weight="700" fill="#8debc4">
     Courses
   </text>
-  <text x="96" y="546" font-family="JetBrains Mono, monospace" font-size="24" fill="#8a93a0">
+  <text x="96" y="546" font-family="IBM Plex Mono, monospace" font-size="24" fill="#8a93a0">
     Rust / TypeScript / WebAssembly / the web
   </text>
 </svg>
