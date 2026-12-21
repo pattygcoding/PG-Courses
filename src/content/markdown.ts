@@ -37,11 +37,10 @@ function sprite(variant: string, shape: string): string {
 const COPY_ICONS =
   sprite(
     'code-copy-icon-copy',
-    '<rect x="9" y="9" width="13" height="13" rx="2" />' +
-      '<path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />',
+    '<path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" />',
   ) +
-  sprite('code-copy-icon-done', '<path d="M20 6 9 17l-5-5" />') +
-  sprite('code-copy-icon-failed', '<path d="M18 6 6 18M6 6l12 12" />')
+  sprite('code-copy-icon-done', '<path d="M5 12l5 5l10 -10" />') +
+  sprite('code-copy-icon-failed', '<path d="M18 6l-12 12" /> <path d="M6 6l12 12" />')
 
 /**
  * The button the copy handler in `useCodeCopy` looks for. It carries no code of
