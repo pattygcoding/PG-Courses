@@ -165,9 +165,9 @@ html[data-theme='light'] .theme-icon-sun {
     @apply btn border border-line/15 text-fg-soft hover:border-accent/40 hover:text-accent;
   }
 
-  /* Small mono pill used for levels, tracks and lesson status. */
+  /* Small mono tag used for levels, tracks and lesson status. */
   .tag {
-    @apply micro inline-flex items-center rounded-full border border-line/15 px-2.5 py-1 text-fg-muted;
+    @apply micro inline-flex items-center rounded border border-line/15 px-2.5 py-1 text-fg-muted;
   }
   .tag-accent {
     border-color: rgb(var(--accent) / 0.4);

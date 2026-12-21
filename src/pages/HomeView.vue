@@ -9,7 +9,6 @@ const categoryCount = catalogue.length
   <div class="shell py-14 sm:py-20">
     <header class="page-heading">
       <div class="eyebrow">
-        <p class="micro text-accent">Course catalogue</p>
         <p class="micro eyebrow-tech text-fg-dim">
           {{ courses.length }} courses
           <span class="text-gutter">/</span>
