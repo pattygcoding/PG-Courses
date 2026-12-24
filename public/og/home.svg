@@ -16,7 +16,7 @@
   <text x="96" y="478" font-family="Geologica, system-ui, sans-serif" font-size="76" font-weight="700" fill="#8debc4">
     Courses
   </text>
-  <text x="96" y="546" font-family="Spline Sans Mono, monospace" font-size="24" fill="#8a93a0">
+  <text x="96" y="546" font-family="Geologica, system-ui, sans-serif" font-size="24" fill="#8a93a0">
     Rust / TypeScript / WebAssembly / the web
   </text>
 </svg>

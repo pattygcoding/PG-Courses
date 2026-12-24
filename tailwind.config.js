@@ -1,6 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 // Design tokens shared with Arcade-PG-Website and the pattygcoding.com
-// portfolio: a navy canvas, a mint accent, Geologica for text and Spline Sans Mono
+// portfolio: a navy canvas, a mint accent, Geologica for text and Geologica for all text (mono only for code)
 // for technical labels.  Every colour reads a CSS variable defined in
 // src/styles.css, so one `data-theme` attribute flips the whole palette.
 export default {
@@ -40,7 +40,7 @@ export default {
       },
       fontFamily: {
         sans: ['Geologica', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        mono: ['"Spline Sans Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        mono: ['"Geologica for all text (mono only for code)"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
     },
   },

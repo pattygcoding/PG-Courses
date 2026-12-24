@@ -110,8 +110,7 @@ html[data-theme='light'] .theme-icon-sun {
 @layer components {
   /* Small uppercase mono label, as on the portfolio ("PG / ENGINEERING"). */
   .micro {
-    @apply font-mono uppercase;
-    letter-spacing: 0.18em;
+    @apply font-sans;
     font-size: 10px;
     line-height: 1.5;
   }
@@ -224,7 +223,7 @@ html[data-theme='light'] .theme-icon-sun {
     @apply font-semibold text-fg-strong;
   }
   .prose code {
-    @apply rounded bg-ink-800 px-1.5 py-0.5 font-mono text-[0.85em] text-fg-strong;
+    @apply rounded bg-ink-800 px-1.5 py-0.5 [font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace] text-[0.85em] text-fg-strong;
   }
   .prose pre {
     @apply mb-4 overflow-x-auto rounded-lg border border-line/10 bg-console p-4;
@@ -233,7 +232,7 @@ html[data-theme='light'] .theme-icon-sun {
     @apply bg-transparent p-0 text-fg-soft;
   }
 
-  /* Spline Sans Mono draws programming ligatures, so `>=` renders as a single
+  /* The platform mono stack may draw programming ligatures, so `>=` renders as a single
      glyph that looks like a greater-than with a line under it, and `->` renders
      as an arrow. The text underneath is unchanged, which is what makes this
      worth a rule rather than a taste: in a course the exact characters are the
